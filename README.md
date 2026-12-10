@@ -1,4 +1,4 @@
-<img alt = "Quality of Queso Logo" src="https://cdn.modrinth.com/data/cached_images/3a78c3754c1fe2f22a511e2c3237f8bebe118c57.png">
+<img alt = "Crown of Life Logo" src="https://cdn.modrinth.com/data/cached_images/3a78c3754c1fe2f22a511e2c3237f8bebe118c57.png">
 
 <hr>
 
@@ -14,4 +14,5 @@
 </div>
 
 <hr>
+
 Created by Dillon8775.
