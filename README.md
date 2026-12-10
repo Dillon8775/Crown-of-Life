@@ -1,7 +1,17 @@
-![Title screen w/ pack](https://cdn.modrinth.com/data/TWHSYnOG/images/3588d84a2a752195e0175049a32f84545007d14f.png)
+<img alt = "Quality of Queso Logo" src="https://cdn.modrinth.com/data/cached_images/3a78c3754c1fe2f22a511e2c3237f8bebe118c57.png">
 
-### Gives Minecraft a peaceful theme, centered around Jesus.
+<hr>
 
-In this pack, you'll find lots of _gold_ textures, and nice splash texts to encourge you with different bible verses.
+<div align="center">
+    <h2>Gives Minecraft a theme centered around Jesus!</h2>
+    <img alt = "Minecraft Latest Version" width = 550 src="https://raw.githubusercontent.com/Dillon8775/ImageGIFs/94ee9a1cc6945e8e3c7dfcc8f5863047d342893e/badges/minecraft-latest-version.svg">
+    <hr><br>
+    <img alt = "Title Screen" width = 800 src="https://cdn.modrinth.com/data/TWHSYnOG/images/3588d84a2a752195e0175049a32f84545007d14f.png">
+    <hr>
+    In this resource pack, you'll find lots of gold textures, and nice splash texts that encourge you with different bible verses.
+    <br><br>
+    Jesus paid the price for all of us, and I think this is a great way to put it into something that people play a lot, including myself!
+</div>
 
-I made this resource pack because I love Jesus and it's a great way to put it into something that people play a lot, including myself!
+<hr>
+Created by Dillon8775.
