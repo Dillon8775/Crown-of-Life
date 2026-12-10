@@ -6,7 +6,7 @@
     <h2>Gives Minecraft a theme centered around Jesus!</h2>
     <img alt = "Minecraft Latest Version" width = 550 src="https://raw.githubusercontent.com/Dillon8775/ImageGIFs/94ee9a1cc6945e8e3c7dfcc8f5863047d342893e/badges/minecraft-latest-version.svg">
     <hr><br>
-    <img alt = "Title Screen" width = 800 src="https://cdn.modrinth.com/data/TWHSYnOG/images/3588d84a2a752195e0175049a32f84545007d14f.png">
+    <img alt = "Title Screen" width = 1280 src="https://github.com/Dillon8775/ImageGIFs/blob/crown-of-life/images/title_screen.png?raw=true">
     <hr>
     In this resource pack, you'll find lots of gold textures, and nice splash texts that encourge you with different bible verses.
     <br><br>
